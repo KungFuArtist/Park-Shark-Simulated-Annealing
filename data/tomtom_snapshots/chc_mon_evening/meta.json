@@ -1,0 +1,13 @@
+{
+  "name": "ch_carrrboro_mon_evening",
+  "fetched_at": "2026-11-16 19:59:26 EST",
+  "bbox": [
+    -79.15,
+    35.84,
+    -78.97,
+    36.0
+  ],
+  "zoom": 16,
+  "tiles_requested": 1221,
+  "n_segments": 2677
+}

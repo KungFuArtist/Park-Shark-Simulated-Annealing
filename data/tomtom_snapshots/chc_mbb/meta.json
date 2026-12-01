@@ -1,0 +1,13 @@
+{
+  "name": "chc_mbb",
+  "fetched_at": "2026-11-20 19:48:29 EST",
+  "bbox": [
+    -79.15,
+    35.84,
+    -78.97,
+    36.0
+  ],
+  "zoom": 16,
+  "tiles_requested": 1221,
+  "n_segments": 2733
+}

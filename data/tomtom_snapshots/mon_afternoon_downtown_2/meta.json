@@ -1,0 +1,13 @@
+{
+  "name": "mon_afternoon_downtown_2",
+  "fetched_at": "2026-11-16 12:44:11 EST",
+  "bbox": [
+    -79.065,
+    35.905,
+    -79.045,
+    35.92
+  ],
+  "zoom": 16,
+  "tiles_requested": 20,
+  "n_segments": 234
+}
